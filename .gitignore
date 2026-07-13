@@ -26,3 +26,7 @@ priv/vault.old/
 # Essence bundles (personal data)
 essences/
 *.zip
+.adlc/*
+!.adlc/tickets.json
+!.adlc/specs/
+.claude/settings.local.json
